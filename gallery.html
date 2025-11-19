@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clever Kids Schools Internationa Photos</title>
+  <title>Clever Kids Schools International Photos</title>
   <!-- bootstrap files -->
   <link rel="stylesheet" href="res/bootstrap/css/bootstrap.css" />
   <link rel="stylesheet" href="res/bootstrap/css/animate.css" />
@@ -17,21 +17,69 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
-    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+  <style>
+    #newsData {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      width: 100%;
+    }
 
+    .gallery-box {
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery-box img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery-box h3 {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .gallery-box h6 {
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 5px;
+    }
+
+    .modal-body img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    #loading {
+      min-height: 200px;
+    }
+
+    .gallery-bg {
+      height: 200px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      margin-top: 80px;
+    }
+  </style>
 </head>
 
 <body>
   <!-- navbar -->
-
   <nav class="navbar navbar-expand-lg shadow bg-light fixed-top">
     <a class="navbar-brand" href="#">
       <img src="res/images/clever_logo.jpeg" style="width: 80px;" class="d-inline-block align-top" alt="">
-
     </a>
     <a href="#" class="navbar-brand font-weight-bold nav-color none">Clever Kids Schools International</a>
-    <button class="navbar-toggler btn-bg  navbar-light" type="button" data-toggle="collapse"
+    <button class="navbar-toggler btn-bg navbar-light" type="button" data-toggle="collapse"
       data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
       aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -63,31 +111,33 @@
           <div class="dropdown-menu">
             <a class="dropdown-item" href="https://app.Schoolssuite.com.ng/">Check Student Result</a>
             <a class="dropdown-item" href="https://app.schoolsuite.com.ng/clever-kids-schools/admission">Admissions</a>
-
           </div>
         </li>
-
       </ul>
     </div>
   </nav>
 
-
   <div class="gallery-bg"></div>
 
   <div class="container">
-    <h1 class="mt-3 mb-4 font-weight-bold text-center">Our Photos</h1>
-
+    <h1 class="mt-5 mb-4 font-weight-bold text-center">Our Photos</h1>
+    <p class="text-center text-muted mb-5">Discover the wonderful moments at Clever Kids Schools International</p>
   </div>
 
+  <!-- Loading State -->
+  <div id="loading" class="text-center py-5">
+    <div class="spinner-border text-primary" role="status">
+      <span class="sr-only">Loading...</span>
+    </div>
+    <p class="mt-2">Loading photos...</p>
+  </div>
 
-  <!-- lightbox gallery -->
-
+  <!-- Gallery Content -->
   <div class="container">
     <div class="row">
-      <div id="newsData"></div>
+      <div id="newsData" class="w-100"></div>
     </div>
   </div>
-
 
   <footer class="news mt-5">
     <div class="container">
@@ -95,29 +145,13 @@
         <div class="col-sm-12 col-md-4 col-lg-4 text-light">
           <div>
             <img src="res/images/clever_logo.jpeg" class="img-fluid" style="width: 100px" alt="" />
-            <span class="font-weight-bold">Clever Kids Schools Internationa</span>
+            <span class="font-weight-bold">Clever Kids Schools International</span>
           </div>
           <div>
-            <p class="mt-3">Equipping Future Queens and Kings.Making responsible and respectful citizens of our pupils
-              is our goal. At Clever Kids Schools International we practise the three R’s (Responsibility, Respect,
-              Ready to learn) </p>
+            <p class="mt-3">Equipping Future Queens and Kings. Making responsible and respectful citizens of our pupils
+              is our goal. At Clever Kids Schools International we practise the three R's (Responsibility, Respect,
+              Ready to learn)</p>
           </div>
-
-
-          <!--Start of Tawk.to Script-->
-          <script type="text/javascript">
-            var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
-            (function () {
-              var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
-              s1.async = true;
-              s1.src = 'https://embed.tawk.to/618a9f066885f60a50bb090f/1fk2nqdd1';
-              s1.charset = 'UTF-8';
-              s1.setAttribute('crossorigin', '*');
-              s0.parentNode.insertBefore(s1, s0);
-            })();
-          </script>
-          <!--End of Tawk.to Script-->
-
         </div>
         <div class="col-sm-12 col-md-4 col-lg-4 text-light smallS">
           <h4><span class="font-weight-bold">Quick </span> Info</h4>
@@ -153,8 +187,7 @@
               </p>
               <div class="flex-item">
                 <h6 class="font-weight-bold">Phone number</h6>
-                <p class="text-mute">+234-805-3268-981, +234-806-9250-293</p>
-                <p class="text-mute">+234-818-476-8453, +234-803-341-9369</p>
+                <p class="text-mute">07031816358</p>
               </div>
             </div>
             <div class="d-flex">
@@ -165,7 +198,7 @@
                 <h6 class="font-weight-bold">Email Address</h6>
                 <p class="">
                   Email:
-                  <span class="nav-colo">info@cleverkidsschoolsinternational.com.ng</span>
+                  <span class="nav-colo">maudlinemgbeowula3@gmail.com</span>
                 </p>
               </div>
             </div>
@@ -175,9 +208,9 @@
               </p>
               <div class="flex-item">
                 <h6 class="font-weight-bold">Location</h6>
-
                 <p class="">
-                  7 Nwala street off Faulks road (B.T.C) <br> Aba , Abia-State , <br> Nigeria.</p>
+                  7 Nwala street off Faulks road (B.T.C) <br> Aba , Abia-State , <br> Nigeria.
+                </p>
               </div>
             </div>
           </div>
@@ -193,98 +226,131 @@
     </div>
   </footer>
 
+  <!-- Scripts -->
   <script src="res/bootstrap/js/popper.js"></script>
   <script src="res/bootstrap/js/bootstrap.jquery.js"></script>
   <script src="res/bootstrap/js/bootstrap.js"></script>
   <script src="res/bootstrap/js/wow.min.js"></script>
   <script src="res/bootstrap/js/lightbox.js"></script>
 
-
-  <script src="https://code.jquery.com/jquery-3.3.1.js" integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
-    crossorigin="anonymous"></script>
-  <script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <script type="text/javascript" src="js/gallery.js"></script>
-
-
-  <script src="https://code.jquery.com/jquery-3.3.1.js" integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
-    crossorigin="anonymous"></script>
-  <script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <script type="text/javascript" src="js/gallery.js"></script>
-
-
-
-
-  <script type="text/javascript">$('.thumbnail').click(function () {
-      $('.modal-body').empty();
-      $($(this).parents('div').html()).appendTo('.modal-body');
-      $('#modal').modal({ show: true });
-    });
-
-    $('#modal').on('show.bs.modal', function () {
-      $('.col-6,.row .thumbnail').addClass('blur');
-    })
-
-    $('#modal').on('hide.bs.modal', function () {
-      $('.col-6,.row .thumbnail').removeClass('blur');
-    })
-
-  </script>
-
-
   <script>
     new WOW().init();
-  </script>
-  <script>
-    fetch("https://app.schoolsuite.com.ng/public/api/781160595/gallery")
-      .then((resp) => resp.json())
-      .then(function (data) {
-        // console.log(data.data.data[0].image_url);
-        let newsData = document.getElementById('newsData');
-        let allNews = data.data.data;
-        for (i = 0; i < allNews.length; i++) {
-          let singleNews = `
-      
-            
-          <div
-            class="gallery-box wow fadeInDown" >
-            <div data-toggle="modal" data-target="#modal${allNews[i].id}">
-              <img
-                src=" ${allNews[i].image_url}"
-                alt="Image 1 - "
-              />
-              <h3>${allNews[i].title}</h3>
-               <h6>${allNews[i].description}</h6>
-            </div>
-          </div>
-           
 
-          <div id="modal${allNews[i].id}" class="modal fade" tabindex="-1" role="dialog">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <button type="button" class="close" data-dismiss="modal"><i class="fa fa-times"></i></button>
-      </div>
-      <div class="modal-body">
-      <img
-                src=" ${allNews[i].image_url}"
-                alt="Image 1"
-                data-target="#myCarousel"
-                data-slide-to="0"
-              />
-      </div>
-    </div>
-  </div>
-        `;
-          let newsD = document.createElement('div');
-          newsD.classList.add('col-lg-4', 'col-sm-6', 'mb-3')
-          newsD.innerHTML = singleNews
-          newsData.append(newsD);
+    // Fetch gallery data
+    fetch("https://app.schoolsuite.com.ng/public/api/781160595/gallery")
+      .then((resp) => {
+        if (!resp.ok) {
+          throw new Error('Network response was not ok');
+        }
+        return resp.json();
+      })
+      .then(function (data) {
+        // Hide loading spinner
+        const loadingElement = document.getElementById('loading');
+        const newsData = document.getElementById('newsData');
+
+        if (loadingElement) {
+          loadingElement.style.display = 'none';
         }
 
+        // Check if data exists
+        if (!data.data || !data.data.data) {
+          throw new Error('Invalid data structure');
+        }
+
+        const allNews = data.data.data;
+
+        // Handle empty state
+        if (allNews.length === 0) {
+          newsData.innerHTML = `
+            <div class="col-12 text-center py-5">
+              <i class="fa fa-picture-o fa-3x text-muted mb-3"></i>
+              <h4 class="text-muted">No photos available yet</h4>
+              <p class="text-muted">Check back later for updates</p>
+            </div>
+          `;
+          return;
+        }
+
+        // Create gallery items
+        let galleryHTML = '';
+
+        for (let i = 0; i < allNews.length; i++) {
+          const news = allNews[i];
+          galleryHTML += `
+            <div class="gallery-item">
+              <div class="gallery-box wow fadeInDown" data-wow-delay="${i * 0.1}s">
+                <div data-toggle="modal" data-target="#modal${news.id}" style="cursor: pointer;">
+                  <img src="${news.image_url}" alt="${news.title || 'School Photo'}" loading="lazy" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h3>${news.title || 'School Photo'}</h3>
+                      <p>${news.description || 'Clever Kids Schools International'}</p>
+                      <span class="view-btn">View Photo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="modal${news.id}" class="modal fade" tabindex="-1" role="dialog">
+              <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title">${news.title || 'School Photo'}</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <i class="fa fa-times"></i>
+                    </button>
+                  </div>
+                  <div class="modal-body text-center">
+                    <img src="${news.image_url}" alt="${news.title || 'School Photo'}" class="img-fluid" />
+                    ${news.description ? `<p class="mt-3">${news.description}</p>` : ''}
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        // Insert all gallery items at once (better performance)
+        newsData.innerHTML = galleryHTML;
+
       })
-      .then(function (error) {
-        console.log(error);
+      .catch(function (error) {
+        console.error('Gallery loading error:', error);
+
+        const loadingElement = document.getElementById('loading');
+        if (loadingElement) {
+          loadingElement.innerHTML = `
+            <div class="alert alert-warning text-center">
+              <i class="fa fa-exclamation-triangle"></i>
+              Unable to load photos at this time. Please try again later.
+              <br><small class="text-muted">Error: ${error.message}</small>
+            </div>
+          `;
+        }
       });
+
+    // Lightbox functionality - only if elements exist
+    document.addEventListener('DOMContentLoaded', function () {
+      const thumbnails = document.querySelectorAll('.thumbnail');
+
+      if (thumbnails.length > 0) {
+        $('.thumbnail').click(function () {
+          $('.modal-body').empty();
+          $($(this).parents('div').html()).appendTo('.modal-body');
+          $('#modal').modal({ show: true });
+        });
+
+        $('#modal').on('show.bs.modal', function () {
+          $('.col-6,.row .thumbnail').addClass('blur');
+        });
+
+        $('#modal').on('hide.bs.modal', function () {
+          $('.col-6,.row .thumbnail').removeClass('blur');
+        });
+      }
+    });
   </script>
 </body>
 
